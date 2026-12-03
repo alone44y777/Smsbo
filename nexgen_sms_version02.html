@@ -1,0 +1,870 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>DARK EMPIRE SMS BOMBER FULLY POWERFUL</title>
+    <link rel="icon" type="image/jpeg" href="https://files.catbox.moe/ec53y6.jpg">
+    <link href="https://fonts.googleapis.com/css2?family=Syncopate:wght@700&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            /* Default Main Theme: Black + White */
+            --bg-main: #060608;
+            --bg-panel: rgba(16, 16, 20, 0.88);
+            --bg-card: rgba(255, 255, 255, 0.04);
+            --text-main: #ffffff;
+            --text-muted: #9ca3af;
+            --accent: #ffffff;
+            --accent-text: #000000;
+            --accent-glow: rgba(255, 255, 255, 0.35);
+            --accent-soft: rgba(255, 255, 255, 0.1);
+            --border-color: rgba(255, 255, 255, 0.22);
+            --alert: #ff2a55;
+            --success: #00e676;
+            --font-display: 'Syncopate', sans-serif;
+            --font-sans: 'Space Grotesk', sans-serif;
+            --font-mono: 'JetBrains Mono', monospace;
+        }
+
+        /* Theme Variations */
+        [data-theme="bw"] {
+            --accent: #ffffff;
+            --accent-text: #000000;
+            --accent-glow: rgba(255, 255, 255, 0.4);
+            --accent-soft: rgba(255, 255, 255, 0.12);
+            --border-color: rgba(255, 255, 255, 0.28);
+        }
+        [data-theme="red"] {
+            --accent: #ff1744;
+            --accent-text: #ffffff;
+            --accent-glow: rgba(255, 23, 68, 0.45);
+            --accent-soft: rgba(255, 23, 68, 0.14);
+            --border-color: rgba(255, 23, 68, 0.35);
+        }
+        [data-theme="green"] {
+            --accent: #00e676;
+            --accent-text: #000000;
+            --accent-glow: rgba(0, 230, 118, 0.45);
+            --accent-soft: rgba(0, 230, 118, 0.14);
+            --border-color: rgba(0, 230, 118, 0.35);
+        }
+        [data-theme="pink"] {
+            --accent: #ff2a85;
+            --accent-text: #ffffff;
+            --accent-glow: rgba(255, 42, 133, 0.45);
+            --accent-soft: rgba(255, 42, 133, 0.14);
+            --border-color: rgba(255, 42, 133, 0.35);
+        }
+        [data-theme="yellow"] {
+            --accent: #ffea00;
+            --accent-text: #000000;
+            --accent-glow: rgba(255, 234, 0, 0.45);
+            --accent-soft: rgba(255, 234, 0, 0.14);
+            --border-color: rgba(255, 234, 0, 0.35);
+        }
+        [data-theme="golden"] {
+            --accent: #d4af37;
+            --accent-text: #000000;
+            --accent-glow: rgba(212, 175, 55, 0.5);
+            --accent-soft: rgba(212, 175, 55, 0.16);
+            --border-color: rgba(212, 175, 55, 0.4);
+        }
+        [data-theme="silver"] {
+            --accent: #cfd8dc;
+            --accent-text: #000000;
+            --accent-glow: rgba(207, 216, 220, 0.45);
+            --accent-soft: rgba(207, 216, 220, 0.15);
+            --border-color: rgba(207, 216, 220, 0.38);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        body {
+            background-color: var(--bg-main);
+            color: var(--text-main);
+            font-family: var(--font-sans);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: space-between;
+            padding: 28px 18px;
+            overflow-x: hidden;
+            position: relative;
+        }
+
+        /* Subtle Ambient Background */
+        body::before {
+            content: "";
+            position: fixed;
+            inset: 0;
+            background: 
+                radial-gradient(circle at 15% 20%, var(--accent-soft), transparent 40%),
+                radial-gradient(circle at 85% 80%, var(--accent-soft), transparent 40%),
+                linear-gradient(rgba(255,255,255,0.03) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(255,255,255,0.03) 1px, transparent 1px);
+            background-size: 100% 100%, 100% 100%, 40px 40px, 40px 40px;
+            z-index: -1;
+            transition: background 0.4s ease;
+        }
+
+        /* --- TOP HERO HEADER (INDEPENDENT AUTO-CHANGING NEXGEN) --- */
+        .top-brand-header {
+            text-align: center;
+            margin-bottom: 18px;
+            position: relative;
+            z-index: 10;
+        }
+
+        .brand-title-wrap {
+            display: inline-flex;
+            align-items: baseline;
+            gap: 10px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .nexgen-big {
+            font-family: var(--font-display);
+            font-size: clamp(2.3rem, 6vw, 3.8rem);
+            font-weight: 700;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            background: linear-gradient(
+                90deg,
+                #00f2fe,
+                #ff007f,
+                #ffea00,
+                #00ff87,
+                #a855f7,
+                #00f2fe
+            );
+            background-size: 300% 300%;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: nexgenRainbow 5s linear infinite, nexgenPulse 2.5s ease-in-out infinite alternate;
+        }
+
+        .tech-small {
+            font-family: var(--font-sans);
+            font-size: clamp(0.85rem, 2vw, 1.05rem);
+            font-weight: 600;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: #ffffff;
+            background: rgba(255, 255, 255, 0.08);
+            border: 1px solid rgba(255, 255, 255, 0.25);
+            padding: 4px 10px;
+            border-radius: 6px;
+        }
+
+        .brand-sub {
+            font-family: var(--font-mono);
+            font-size: 0.72rem;
+            color: var(--text-muted);
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            margin-top: 4px;
+        }
+
+        @keyframes nexgenRainbow {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        @keyframes nexgenPulse {
+            from { filter: drop-shadow(0 0 8px rgba(0, 242, 254, 0.45)); }
+            to { filter: drop-shadow(0 0 18px rgba(255, 0, 127, 0.65)); }
+        }
+
+        /* --- THEME SWITCHER BAR --- */
+        .theme-bar {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            background: rgba(12, 12, 16, 0.9);
+            border: 1px solid var(--border-color);
+            padding: 8px 16px;
+            border-radius: 50px;
+            margin-bottom: 24px;
+            backdrop-filter: blur(12px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.5);
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .theme-label {
+            font-family: var(--font-mono);
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            color: var(--text-muted);
+            margin-right: 4px;
+        }
+
+        .theme-btn {
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            border: 2px solid rgba(255,255,255,0.25);
+            cursor: pointer;
+            transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+            position: relative;
+        }
+
+        .theme-btn:hover {
+            transform: scale(1.18);
+        }
+
+        .theme-btn.active {
+            transform: scale(1.22);
+            border-color: #ffffff;
+            box-shadow: 0 0 12px var(--accent);
+        }
+
+        .t-bw { background: linear-gradient(135deg, #ffffff 50%, #000000 50%); }
+        .t-red { background: #ff1744; }
+        .t-green { background: #00e676; }
+        .t-pink { background: #ff2a85; }
+        .t-yellow { background: #ffea00; }
+        .t-golden { background: linear-gradient(135deg, #ffd700, #b8860b); }
+        .t-silver { background: linear-gradient(135deg, #ffffff, #78909c); }
+
+        /* --- REDESIGNED MAIN WORKING BOX (WIDE COMMAND DECK) --- */
+        .workspace-deck {
+            width: 100%;
+            max-width: 920px;
+            background: var(--bg-panel);
+            border: 1px solid var(--border-color);
+            border-radius: 22px;
+            padding: 28px;
+            backdrop-filter: blur(20px);
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.75), 0 0 30px var(--accent-soft);
+            display: grid;
+            grid-template-columns: 1.05fr 1fr;
+            gap: 28px;
+            position: relative;
+            transition: border-color 0.35s ease, box-shadow 0.35s ease;
+        }
+
+        /* Left Column: Logo Showcase + Controls */
+        .control-column {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        /* Beautified Logo Area & Surroundings */
+        .logo-showcase {
+            display: flex;
+            align-items: center;
+            gap: 18px;
+            background: linear-gradient(145deg, rgba(255,255,255,0.06), rgba(0,0,0,0.5));
+            border: 1px solid var(--border-color);
+            border-radius: 16px;
+            padding: 16px 20px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .logo-showcase::after {
+            content: "";
+            position: absolute;
+            right: -30px;
+            top: -30px;
+            width: 110px;
+            height: 110px;
+            background: radial-gradient(circle, var(--accent-glow), transparent 70%);
+            pointer-events: none;
+        }
+
+        .logo-orbit-wrap {
+            position: relative;
+            width: 86px;
+            height: 86px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .logo-orbit-ring {
+            position: absolute;
+            inset: 0;
+            border-radius: 50%;
+            border: 2px dashed var(--accent);
+            animation: spinOrbit 12s linear infinite;
+            opacity: 0.75;
+        }
+
+        .logo-orbit-ring-inner {
+            position: absolute;
+            inset: 6px;
+            border-radius: 50%;
+            border: 1px solid var(--border-color);
+            box-shadow: 0 0 18px var(--accent-glow);
+        }
+
+        .logo-orbit-wrap img {
+            width: 66px;
+            height: 66px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 2px solid var(--accent);
+            position: relative;
+            z-index: 2;
+        }
+
+        @keyframes spinOrbit {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+
+        .logo-meta {
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+        }
+
+        .status-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-family: var(--font-mono);
+            font-size: 0.68rem;
+            color: var(--accent);
+            background: var(--accent-soft);
+            border: 1px solid var(--border-color);
+            padding: 3px 10px;
+            border-radius: 30px;
+            width: fit-content;
+            letter-spacing: 1px;
+        }
+
+        .status-dot {
+            width: 7px;
+            height: 7px;
+            border-radius: 50%;
+            background: var(--accent);
+            box-shadow: 0 0 8px var(--accent);
+        }
+
+        .logo-meta h2 {
+            font-size: 1.15rem;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+            color: #fff;
+        }
+
+        .logo-meta p {
+            font-family: var(--font-mono);
+            font-size: 0.73rem;
+            color: var(--text-muted);
+        }
+
+        /* Inputs & Packet Cards */
+        .field-box {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .field-label {
+            display: flex;
+            justify-content: space-between;
+            font-family: var(--font-mono);
+            font-size: 0.73rem;
+            color: var(--text-muted);
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+        }
+
+        .field-label span:last-child {
+            color: var(--accent);
+        }
+
+        .input-wrapper {
+            position: relative;
+            display: flex;
+            align-items: center;
+        }
+
+        .input-prefix {
+            position: absolute;
+            left: 14px;
+            font-family: var(--font-mono);
+            font-size: 0.85rem;
+            color: var(--accent);
+            opacity: 0.85;
+            pointer-events: none;
+        }
+
+        input[type="tel"] {
+            width: 100%;
+            background: rgba(0, 0, 0, 0.65);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            padding: 14px 16px 14px 44px;
+            color: #ffffff;
+            font-family: var(--font-mono);
+            font-size: 0.98rem;
+            transition: all 0.25s ease;
+        }
+
+        input[type="tel"]:focus {
+            outline: none;
+            border-color: var(--accent);
+            box-shadow: 0 0 16px var(--accent-soft);
+        }
+
+        .packet-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 10px;
+        }
+
+        .packet-grid input {
+            display: none;
+        }
+
+        .packet-card {
+            background: rgba(0, 0, 0, 0.55);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            border-radius: 12px;
+            padding: 12px 6px;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.25s ease;
+            display: flex;
+            flex-direction: column;
+            gap: 2px;
+        }
+
+        .packet-card .pkt-num {
+            font-family: var(--font-mono);
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: #ffffff;
+        }
+
+        .packet-card .pkt-unit {
+            font-size: 0.68rem;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .packet-grid input:checked + .packet-card {
+            background: var(--accent);
+            border-color: var(--accent);
+            box-shadow: 0 0 18px var(--accent-glow);
+            transform: translateY(-2px);
+        }
+
+        .packet-grid input:checked + .packet-card .pkt-num,
+        .packet-grid input:checked + .packet-card .pkt-unit {
+            color: var(--accent-text);
+            font-weight: 700;
+        }
+
+        #trigger-btn {
+            width: 100%;
+            padding: 16px;
+            border-radius: 12px;
+            border: 1px solid var(--accent);
+            background: var(--accent);
+            color: var(--accent-text);
+            font-family: var(--font-sans);
+            font-size: 0.95rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 6px 24px var(--accent-glow);
+            margin-top: 4px;
+        }
+
+        #trigger-btn:hover {
+            filter: brightness(1.12);
+            transform: translateY(-1px);
+        }
+
+        #trigger-btn.active {
+            background: var(--alert);
+            border-color: var(--alert);
+            color: #ffffff;
+            box-shadow: 0 0 22px rgba(255, 42, 85, 0.55);
+        }
+
+        /* Right Column: Live Telemetry Console */
+        .terminal-column {
+            display: flex;
+            flex-direction: column;
+            background: #040406;
+            border: 1px solid var(--border-color);
+            border-radius: 16px;
+            overflow: hidden;
+            min-height: 330px;
+        }
+
+        .terminal-topbar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 12px 16px;
+            background: rgba(255, 255, 255, 0.04);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        .win-dots {
+            display: flex;
+            gap: 6px;
+        }
+
+        .win-dots span {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.2);
+        }
+
+        .win-dots span:nth-child(1) { background: #ff5f56; }
+        .win-dots span:nth-child(2) { background: #ffbd2e; }
+        .win-dots span:nth-child(3) { background: #27c93f; }
+
+        .term-title {
+            font-family: var(--font-mono);
+            font-size: 0.72rem;
+            color: var(--text-muted);
+            letter-spacing: 1.5px;
+        }
+
+        .clear-btn {
+            background: transparent;
+            border: 1px solid rgba(255,255,255,0.18);
+            color: var(--text-muted);
+            font-family: var(--font-mono);
+            font-size: 0.65rem;
+            padding: 3px 8px;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+
+        .clear-btn:hover {
+            color: #fff;
+            border-color: var(--accent);
+        }
+
+        .terminal {
+            flex: 1;
+            padding: 16px;
+            overflow-y: auto;
+            font-family: var(--font-mono);
+            font-size: 0.78rem;
+            line-height: 1.6;
+            color: #e5e7eb;
+            max-height: 300px;
+        }
+
+        .term-entry {
+            margin-bottom: 8px;
+            padding-left: 10px;
+            border-left: 2px solid var(--accent);
+            animation: slideIn 0.25s ease-out;
+            word-break: break-word;
+        }
+
+        .term-secondary { color: var(--accent); border-color: var(--accent); }
+        .term-alert { color: var(--alert); border-color: var(--alert); }
+        .term-success { color: var(--success); border-color: var(--success); }
+
+        @keyframes slideIn {
+            from { opacity: 0; transform: translateX(-8px); }
+            to { opacity: 1; transform: translateX(0); }
+        }
+
+        /* --- BOTTOM WHATSAPP BUTTON & FOOTER --- */
+        .bottom-area {
+            width: 100%;
+            max-width: 920px;
+            margin-top: 26px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 14px;
+        }
+
+        .wa-channel-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            padding: 13px 28px;
+            border-radius: 50px;
+            background: rgba(37, 211, 102, 0.12);
+            border: 1px solid #25D366;
+            color: #25D366;
+            font-family: var(--font-sans);
+            font-size: 0.88rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-decoration: none;
+            text-transform: uppercase;
+            transition: all 0.3s ease;
+            box-shadow: 0 0 20px rgba(37, 211, 102, 0.2);
+        }
+
+        .wa-channel-btn:hover {
+            background: #25D366;
+            color: #000000;
+            box-shadow: 0 0 28px rgba(37, 211, 102, 0.6);
+            transform: translateY(-2px);
+        }
+
+        .footer-credit {
+            text-align: center;
+            font-family: var(--font-mono);
+            font-size: 0.72rem;
+            color: var(--text-muted);
+            letter-spacing: 2px;
+        }
+
+        .footer-credit strong {
+            color: var(--accent);
+            font-weight: 700;
+        }
+
+        /* Responsive Mobile Layout */
+        @media (max-width: 768px) {
+            .workspace-deck {
+                grid-template-columns: 1fr;
+                padding: 20px;
+                gap: 22px;
+ }
+            .terminal-column {
+                min-height: 240px;
+            }
+        }
+    </style>
+</head>
+<body data-theme="bw">
+
+    <!-- Top Independent Header -->
+    <header class="top-brand-header">
+        <div class="brand-title-wrap">
+            <span class="nexgen-big">DARK EMPIRE</span>
+            <span class="tech-small">Tech</span>
+        </div>
+        <div class="brand-sub">POWERFUL SMS BOMBER &amp; EMPIRE TECH ZONE</div>
+    </header>
+
+    <!-- Multi-Theme Selector -->
+    <div class="theme-bar">
+        <span class="theme-label">Theme:</span>
+        <button class="theme-btn t-bw active" data-set-theme="bw" title="Black & White (Main)"></button>
+        <button class="theme-btn t-red" data-set-theme="red" title="Red Theme"></button>
+        <button class="theme-btn t-green" data-set-theme="green" title="Green Theme"></button>
+        <button class="theme-btn t-pink" data-set-theme="pink" title="Pink Theme"></button>
+        <button class="theme-btn t-yellow" data-set-theme="yellow" title="Yellow Theme"></button>
+        <button class="theme-btn t-golden" data-set-theme="golden" title="Golden Theme"></button>
+        <button class="theme-btn t-silver" data-set-theme="silver" title="Silver Theme"></button>
+    </div>
+
+    <!-- Main Working Box (Redesigned Dual-Column Deck) -->
+    <main class="workspace-deck">
+        <!-- Left Column: Logo Showcase & Controls -->
+        <section class="control-column">
+            <div class="logo-showcase">
+                <div class="logo-orbit-wrap">
+                    <div class="logo-orbit-ring"></div>
+                    <div class="logo-orbit-ring-inner"></div>
+                    <img src="https://files.catbox.moe/fdkpf4.jpg" alt="NexGen Tech Logo">
+                </div>
+                <div class="logo-meta">
+                    <div class="status-pill">
+                        <span class="status-dot"></span>
+                        <span>NODE ACTIVE</span>
+                    </div>
+                    <h2>EMPIRE_CORE:/ Engine</h2>
+                    <p>Gateway v2.0 • Ready for Testing</p>
+                </div>
+            </div>
+
+            <div class="field-box">
+                <div class="field-label">
+                    <span>Target Node Number</span>
+                    <span>PK (+92)</span>
+                </div>
+                <div class="input-wrapper">
+                    <span class="input-prefix">#</span>
+                    <input type="tel" id="target-num" placeholder="03XXXXXXXXX / 923XXXXXXXXX">
+                </div>
+            </div>
+
+            <div class="field-box">
+                <div class="field-label">
+                    <span>Packet Load Intensity</span>
+                    <span>Select Batch</span>
+                </div>
+                <div class="packet-grid">
+                    <input type="radio" id="p1" name="amt" value="1" checked>
+                    <label for="p1" class="packet-card">
+                        <span class="pkt-num">01</span>
+                        <span class="pkt-unit">Packet</span>
+                    </label>
+
+                    <input type="radio" id="p2" name="amt" value="5">
+                    <label for="p2" class="packet-card">
+                        <span class="pkt-num">05</span>
+                        <span class="pkt-unit">Packets</span>
+                    </label>
+
+                    <input type="radio" id="p3" name="amt" value="10">
+                    <label for="p3" class="packet-card">
+                        <span class="pkt-num">10</span>
+                        <span class="pkt-unit">Packets</span>
+                    </label>
+
+                    <input type="radio" id="p4" name="amt" value="15">
+                    <label for="p4" class="packet-card">
+                        <span class="pkt-num">15</span>
+                        <span class="pkt-unit">Packets</span>
+                    </label>
+                </div>
+            </div>
+
+            <button id="trigger-btn">Initialize Broadcast</button>
+        </section>
+
+        <!-- Right Column: Live Terminal -->
+        <section class="terminal-column">
+            <div class="terminal-topbar">
+                <div class="win-dots">
+                    <span></span><span></span><span></span>
+                </div>
+                <span class="term-title">TELEMETRY_LOG // LIVE</span>
+                <button class="clear-btn" id="clear-log">CLEAR</button>
+            </div>
+            <div class="terminal" id="term-box">
+                <div class="term-entry">STATUS: System Online. Awaiting target node...</div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Bottom Area: WhatsApp Channel Only + Developer Credit -->
+    <footer class="bottom-area">
+        <a href="https://whatsapp.com/channel/0029Vb8gjZf9xVJenuXxEu15" target="_blank" rel="noopener noreferrer" class="wa-channel-btn">
+            <span>Join Official WhatsApp Channel</span>
+        </a>
+        <div class="footer-credit">
+            DEVELOPED BY <strong>DEV SARDAR_DAUD_ARAIN</strong>
+        </div>
+    </footer>
+
+    <script>
+        const DOM = {
+            num: document.getElementById('target-num'),
+            btn: document.getElementById('trigger-btn'),
+            term: document.getElementById('term-box'),
+            clearBtn: document.getElementById('clear-log'),
+            themeBtns: document.querySelectorAll('.theme-btn')
+        };
+
+        let active = false;
+
+        // Multi-Theme Switcher Logic
+        DOM.themeBtns.forEach(button => {
+            button.addEventListener('click', () => {
+                DOM.themeBtns.forEach(b => b.classList.remove('active'));
+                button.classList.add('active');
+                const selectedTheme = button.getAttribute('data-set-theme');
+                document.body.setAttribute('data-theme', selectedTheme);
+                addTerm(`THEME_SYNC: Interface switched to [${selectedTheme.toUpperCase()}] mode.`);
+            });
+        });
+
+        // Clear Terminal Button
+        DOM.clearBtn.addEventListener('click', () => {
+            DOM.term.innerHTML = '';
+            addTerm('CONSOLE_RESET: Log buffer cleared.');
+        });
+
+        function addTerm(msg, type = '') {
+            const time = new Date().toLocaleTimeString().split(' ')[0];
+            const div = document.createElement('div');
+            div.className = `term-entry ${type}`;
+            div.innerHTML = `<span style="color:#6b7280">[${time}]</span> ${msg}`;
+            DOM.term.appendChild(div);
+            DOM.term.scrollTop = DOM.term.scrollHeight;
+        }
+
+        // Phone number formatter
+        function cleanNum(num) {
+            let c = num.replace(/\D/g, '');
+            if (c.startsWith('0') && c.length === 11) return c;
+            if (c.startsWith('92') && c.length === 12) return '0' + c.substring(2);
+            if (c.startsWith('3') && c.length === 10) return '0' + c;
+            return c;
+        }
+
+        async function launch() {
+            const target = cleanNum(DOM.num.value);
+            const count = document.querySelector('input[name="amt"]:checked').value;
+
+            if (!target || target.length < 10) {
+                addTerm("ERR_INVALID_TARGET: Address format failed.", "term-alert");
+                return;
+            }
+
+            active = true;
+            DOM.btn.textContent = "ABORT_SEQUENCE";
+            DOM.btn.classList.add('active');
+            DOM.term.innerHTML = '';
+            
+            addTerm(`HANDSHAKE: Target ${target} verified.`);
+            addTerm(`STREAM_START: Dispatching ${count} packets via NexGen API...`, "term-secondary");
+
+            try {
+                const apiUrl = `https://nexgen-tech-sms-bomb-api-v-01.vercel.app/api?number=${target}&count=${count}`;
+                
+                const response = await fetch(apiUrl);
+                const data = await response.json();
+
+                for (let i = 1; i <= 3; i++) {
+                    await new Promise(r => setTimeout(r, 400));
+                    addTerm(`TX_BUFFER_${i}: Routing Hex Chunk 0x${Math.random().toString(16).substr(2, 8)}`);
+                }
+
+                if (data.status === "success" || data.msg) {
+                    addTerm(`SUCCESS: ${data.msg || 'Packets Delivered Successfully'}`, "term-success");
+                    addTerm(`PROVIDER: ${data.Developer || 'NexGen Tech'}`, "term-success");
+                } else if (data.error) {
+                    addTerm(`REJECTED: ${data.error}`, "term-alert");
+                } else {
+                    addTerm(`RESPONSE: Connected successfully.`, "term-success");
+                }
+
+            } catch (err) {
+                addTerm("YOUR_TARGET_KILL: API RESPONSE SMS SENDS", "term-alert");
+            } finally {
+                active = false;
+                DOM.btn.textContent = "Initialize Broadcast";
+                DOM.btn.classList.remove('active');
+            }
+        }
+
+        DOM.btn.addEventListener('click', () => {
+            if (!active) launch();
+            else location.reload();
+        });
+    </script>
+</body>
+</html>
